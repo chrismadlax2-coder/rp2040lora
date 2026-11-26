@@ -142,3 +142,11 @@ Copy-Item build/examples/crsf-rc/crsf_rx.uf2 I:\
       `[RX] Rate: 0 pkts/s | FHSS: SEARCHING (Ch0) | Bound UID: 0x2B411597 | RSSI: -1dBm | SNR: 2dB`
     - **地面站即時舵量**：實體手動操作板 C 連接之遙控器搖桿，Mission Planner 接收機分頁舵量完全無任何變化與抖動，穩如泰山。
     - **驗證結論**：舊發射機（板 C）已被徹底作廢，百分之百無法再對板 A 產生任何控制或干擾，雙向防串擾機制無懈可擊。
+
+---
+
+## 開源許可證 (License)
+
+本專案採用 [GNU General Public License v3.0 (GPL-3.0)](LICENSE) 開源授權協議。
+
+歡迎社群自由研究、使用、修改與分發。依據 GPL-3.0 規範，任何包含或基於本專案原始碼的修改與衍生作品，均需維持以相同 GPL-3.0 授權條款開源並提供完整原始碼。詳細條款請參閱專案根目錄的 [LICENSE](LICENSE) 檔案。
